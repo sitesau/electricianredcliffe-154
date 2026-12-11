@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1179,
+  "structure": "umbrella",
+  "slug": "electricianredcliffe-154",
+  "project": "electrical-services-redcliffe-local-options-compared-bb215a8f6d",
+  "parent_t1_ref": "electricianredcliffe-005",
+  "node_role": "buffer",
+  "money_target": "electricianredcliffe.au",
+  "primary_kw": "electrical services redcliffe local options compared",
+  "intended_url": "https://aumedia.neocities.org/electrical-services-redcliffe-local-options-compared-bb215a8f6d/",
+  "tier": "T2",
+  "writeback_nonce": "22fcc97c4f6987e8",
+  "links": [
+    {
+      "target_url": "https://electrical-services-redcliffe-electricianredcliffe-005-fcb089.gitlab.io/",
+      "anchor": "this page",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
